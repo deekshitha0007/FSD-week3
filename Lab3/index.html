@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Lab 3 - Advanced Positioning & Float</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>CSS Positioning & Float</h1>
+    </header>
+
+    <main>
+        <h2>1. Static Positioning</h2>
+        <div class="static">Static Box 1</div>
+        <div class="static">Static Box 2</div>
+
+        <h2>2. Relative Positioning</h2>
+        <div class="relative">Relative Box 1</div>
+        <div class="relative">Relative Box 2</div>
+
+        <h2>3. Absolute Positioning</h2>
+        <div class="parent">
+            Parent Container
+            <div class="absolute">
+                Absolute Box
+            </div>
+        </div>
+
+        <h2>4. Float Example</h2>
+        <img
+            src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=500"
+            alt="Beautiful landscape"
+            class="float-img"
+        >
+
+        <p>
+            This is a floating image positioned on the left side.
+            The text automatically wraps around the image because
+            we have used the CSS float property.
+            Float is useful for placing images beside paragraphs.
+        </p>
+
+        <div class="clearfix"></div>
+
+        <h2>5. Two Column Layout</h2>
+        <div class="columns">
+            <div class="sidebar">
+                Sidebar
+            </div>
+
+            <div class="content">
+                <h3>Main Content</h3>
+                <p>
+                    This is the main content area.
+                    It takes up the remaining space next to the sidebar.
+                </p>
+                <p>
+                    The sidebar uses absolute positioning,
+                    while the parent container uses relative positioning.
+                </p>
+            </div>
+        </div>
+
+        <h2>6. Sticky Positioning</h2>
+        <div class="sticky">
+            Sticky element!
+        </div>
+
+        <p>
+            Scroll down to see how sticky positioning works.
+        </p>
+
+        <div class="extra">
+            <p>Scroll down to test CSS positioning.</p>
+            <p>Static elements stay in normal document flow.</p>
+            <p>Relative elements move from their original position.</p>
+            <p>Absolute elements are positioned relative to their parent.</p>
+            <p>Fixed elements stay visible while scrolling.</p>
+            <p>Sticky elements stick when reaching their scroll position.</p>
+        </div>
+
+    </main>
+
+    <footer>
+        CSS Positioning and Float - Lab 3
+    </footer>
+
+</body>
+</html>
