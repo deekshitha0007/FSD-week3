@@ -1,0 +1,118 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: navy;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    z-index: 100;
+}
+
+main {
+    padding: 20px;
+    padding-top: 100px;
+}
+
+h2 {
+    margin-top: 40px;
+}
+
+.static {
+    position: static;
+    background-color: lightblue;
+    padding: 20px;
+    margin: 10px;
+}
+
+.relative {
+    position: relative;
+    top: 10px;
+    left: 20px;
+    background-color: lightgreen;
+    padding: 20px;
+    margin: 10px;
+}
+
+.parent {
+    position: relative;
+    background-color: lightyellow;
+    height: 150px;
+    padding: 20px;
+}
+
+.absolute {
+    position: absolute;
+    top: 50px;
+    right: 20px;
+    background-color: orange;
+    padding: 20px;
+}
+
+.float-img {
+    float: left;
+    width: 250px;
+    height: 160px;
+    object-fit: cover;
+    margin-right: 15px;
+    margin-bottom: 10px;
+}
+
+.clearfix {
+    clear: both;
+}
+
+.columns {
+    position: relative;
+    background-color: #eee;
+    min-height: 180px;
+    padding-left: 180px;
+    margin-top: 20px;
+}
+
+.sidebar {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 160px;
+    height: 100%;
+    background-color: lightcoral;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+.content {
+    padding: 20px;
+}
+
+.sticky {
+    position: sticky;
+    top: 80px;
+    background-color: lightblue;
+    padding: 15px;
+    margin-top: 20px;
+    z-index: 5;
+}
+
+.extra {
+    height: 500px;
+    background-color: #f2f2f2;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+footer {
+    clear: both;
+    background-color: navy;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}

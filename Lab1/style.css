@@ -1,0 +1,37 @@
+
+p {
+    color: blue;
+    font-size: 18px;
+}
+
+#box {
+    background-color: lightyellow;
+    border: 2px solid orange;
+    padding: 20px;
+    margin: 15px;
+}
+
+.s {
+    color: red;
+    font-weight: bold;
+}
+
+
+a[href*="http"] {
+    color: green;
+    font-weight: bold;
+}
+
+a:hover {
+    color: red;
+}
+
+p::first-letter {
+    font-size: 30px;
+    color: red;
+}
+
+li:nth-child(even) {
+    background-color: lightblue;
+    padding: 5px;
+}
