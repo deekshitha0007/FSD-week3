@@ -1,0 +1,56 @@
+
+body {
+    font-family: Arial;
+    margin: 0;
+}
+
+h1 {
+    text-align: center;
+    padding: 20px;
+}
+
+nav {
+    background-color: blue;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    text-align: center;
+}
+
+nav ul li {
+    display: inline-block;
+    padding: 15px 25px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+nav ul li:hover {
+    background-color: lightcoral;
+}
+
+section {
+    padding: 30px;
+    text-align: center;
+    background-color: lightgray;
+    border: 1px solid black;
+}
+
+@media (max-width: 600px) {
+
+    nav ul li {
+        display: block;
+        padding: 12px;
+    }
+
+    nav ul li a {
+        display: block;
+    }
+
+}
